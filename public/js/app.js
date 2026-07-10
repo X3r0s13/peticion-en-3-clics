@@ -68,6 +68,12 @@ async function crearCausa(event) {
 async function pintarCausas(causas) {
   const contenedor = document.getElementById("listaCausas");
 
+  <p>
+  <button type="button" onclick="descargarPdf(${causa.id})">
+    Descargar PDF
+  </button>
+</p>
+
   contenedor.innerHTML = causas
     .map((causa) => {
       return `
